@@ -1,0 +1,35 @@
+{
+  "name": "ScrollBarTestTheme",
+  "author": "YourCompany",
+  "dark": true,
+  "colors": {
+    "primaryRed": "#821010"
+  },
+  "ui": {
+    "Button.background": "primaryRed",
+
+    "ScrollBar.background": "#e4ecef",
+    "ScrollBar.thumbColor": "#dae2e5",
+    "ScrollBar.hoverThumbColor": "#c3dbe5bf",
+    "ScrollBar.thumbBorderColor": "#dae2e5",
+    "ScrollBar.hoverThumbBorderColor": "#c3dbe5bf",
+
+    "ScrollBar.Transparent.thumbColor": "#dae2e5",
+    "ScrollBar.Transparent.hoverThumbColor": "#c3dbe5bf",
+    "ScrollBar.Transparent.thumbBorderColor": "#dae2e5",
+    "ScrollBar.Transparent.hoverThumbBorderColor": "#c3dbe5bf",
+
+    "ScrollBar.Mac.thumbColor": "#dae2e5",
+    "ScrollBar.Mac.hoverThumbColor": "#c3dbe5bf",
+    "ScrollBar.Mac.thumbBorderColor": "#dae2e5",
+    "ScrollBar.Mac.hoverThumbBorderColor": "#c3dbe5bf",
+
+    "ScrollBar.Mac.Transparent.thumbColor": "#dae2e5",
+    "ScrollBar.Mac.Transparent.hoverThumbColor": "#c3dbe5bf",
+    "ScrollBar.Mac.Transparent.thumbBorderColor": "#dae2e5",
+    "ScrollBar.Mac.Transparent.hoverThumbBorderColor": "#c3dbe5bf",
+
+    "Scrollbar.Tabs.ThumbColor": "#dae2e5",
+    "Scrollbar.Tabs.TransparentThumbColor": "#dae2e5"
+  }
+}
